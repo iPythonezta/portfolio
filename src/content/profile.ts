@@ -23,7 +23,7 @@ export const profile = {
     { label: "Freelance orders delivered", value: 90, suffix: "+" },
     { label: "Average client rating", value: 4.9, suffix: "/5", decimals: 1 },
     { label: "Building software since", value: 2022, suffix: "", plain: true },
-    { label: "Featured projects", value: 8, suffix: "" },
+    { label: "Featured projects", value: 9, suffix: "" },
   ],
 };
 
@@ -97,6 +97,7 @@ export const certifications = [
     issuer: "Google",
     kind: "Professional Certificate",
     covers: "Python scripting, interacting with the OS, Git and GitHub, debugging and troubleshooting, configuration management and cloud, automating real-world tasks.",
+    credly: { id: "ceb797cc-5245-4fcd-95be-545c6cde9d66", badge: "/media/badges/google-it-automation.png", issued: "2022-01-23", via: "Coursera", skills: ["Operating Systems", "System Administration", "Troubleshooting", "IT Infrastructure Services", "Computer Networking", "Security"] },
     appliedIn: ["fb-lead-radar", "x-automation-suite"],
   },
   {
@@ -104,6 +105,7 @@ export const certifications = [
     issuer: "Meta",
     kind: "Professional Certificate",
     covers: "Python and Django, REST API design, MySQL and databases, version control, Linux and testing, finishing with a capstone back-end project.",
+    credly: { id: "fa52ec69-00b3-4d36-bacc-b968cf8d856f", badge: "/media/badges/meta-back-end.png", issued: "2024-07-03", via: "Coursera", level: "Foundational", skills: ["APIs", "Databases", "Python", "SQL", "JSON", "Version Control", "Cloud Hosting"] },
     appliedIn: ["inventory-management-tool", "pakwarera"],
     link: { label: "Capstone repository", href: "https://github.com/iPythonezta/Meta-Backend-Final-Project" },
   },
@@ -119,6 +121,7 @@ export const certifications = [
     issuer: "IBM",
     kind: "Professional Certificate",
     covers: "Machine learning with Python and scikit-learn, deep learning frameworks, building and evaluating models.",
+    credly: { id: "3838d829-c0d6-4913-af38-dfaf634721b1", badge: "/media/badges/ibm-ai-engineering.png", issued: "2023-05-01", via: "Coursera", level: "Advanced", skills: ["AI", "Machine Learning", "Deep Learning", "Neural Networks", "Computer Vision", "Data Science"] },
     appliedIn: ["draftgenius", "pakwarera"],
   },
   {
@@ -129,6 +132,14 @@ export const certifications = [
     appliedIn: [] as string[],
   },
 ];
+
+// Course badges on Credly that sit under the IBM AI Engineering certificate.
+export const courseBadges = [
+  { name: "Machine Learning with Python", issuer: "IBM", credly: { id: "d24b33aa-a706-4a99-8ab7-933d97ac8e28", badge: "/media/badges/ibm-ml-python.png", issued: "2023-03-08", via: "Coursera" } },
+  { name: "Deep Learning Essentials with Keras", issuer: "IBM", credly: { id: "22312804-a0d5-40f8-a2b9-5989f04edd37", badge: "/media/badges/ibm-deep-learning-keras.png", issued: "2023-03-09", via: "Coursera" } },
+];
+
+export const credlyProfile = "https://www.credly.com/users/huzaifa-azhar";
 
 export const languages = ["English", "Urdu"];
 

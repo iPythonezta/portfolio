@@ -130,7 +130,7 @@ const rawProjects: Project[] = [
 # memory-map the file and read only the postings it needs.`,
     },
     media: { loop: "/media/bigsearch/loop.mp4", demo: "/media/bigsearch/demo.mp4", poster: "/media/bigsearch/poster.jpg" },
-    note: "Demo runs the real BigSearchServer on a small index built from the repo's sample files (100 web pages + 100 research papers). The full 48k-page index and semantic model are not included, so semantic scores read 0.000.",
+    note: "Recorded against the real BigSearchServer on a rebuilt index of about 81,000 documents (web pages plus CORD-19 papers) with a redesigned React UI. The semantic model is not bundled, so semantic ranking is switched off and results are keyword plus PageRank.",
     links: [
       { label: "Processing & indexing pipeline (BigSearch)", href: "https://github.com/iPythonezta/BigSearch" },
       { label: "Search server & UI (BigSearchServer)", href: "https://github.com/iPythonezta/BigSearchServer" },
@@ -188,7 +188,7 @@ const rawProjects: Project[] = [
     },
     media: { loop: "/media/draftgenius/loop.mp4", demo: "/media/draftgenius/demo.mp4", poster: "/media/draftgenius/poster.jpg" },
     links: [{ label: "Source on GitHub", href: "https://github.com/Asim-Shoaib/FantasyPredictorServer" }],
-    note: "Recorded locally with Playwright; idle waits are sped up. Repository is under my teammate's account; my research notebooks for the Elo and HMM work live in a separate folder.",
+    note: "Recorded locally in 1080p with captions; the genetic-algorithm run is shown in real time. Repository",
     resumeBullets: [
       "Co-built an AI fantasy-cricket team optimiser for the Pakistan Super League (PSL) that generates Safe, Balanced and Explosive XIs for any fixture.",
       "Modelled player form with Hidden Markov Models (cold, average, hot) and a chronological Elo rating across eight T20 leagues.",
@@ -247,7 +247,7 @@ forecast = m.predict(future)
 h6, h12, h24 = (_closest_yhat(h) for h in (6, 12, 24))`,
     },
     media: { loop: "/media/pakwarera/loop.mp4", demo: "/media/pakwarera/demo.mp4", poster: "/media/pakwarera/poster.jpg" },
-    note: "Recorded on the live deployment after logging in with Discord. Shows the market tools only (order-book depth, P&L analytics, Prophet forecasts); idle waits are trimmed. Country and citizen intelligence pages are not shown because they contain other players' data.",
+    note: "Recorded on the live deployment after logging in with Discord. Shows the market tools only (market overview, order-book depth, P&L analytics, Prophet forecasts). Country and citizen intelligence pages are not shown because they contain other players' data.",
     links: [{ label: "Live site (Discord login required)", href: "https://pakwarera.azurewebsites.net" }],
     resumeBullets: [
       "Built and maintain a Flask platform for a live strategy game, deployed to Azure Web Apps through a GitHub Actions CI/CD pipeline.",
@@ -421,7 +421,7 @@ INSTRUCTIONS:
 - Return ONLY a JSON object: {"fields": [{"field_id": ..., "value": ...}]}`,
     },
     media: { loop: "/media/acord-form-filler/loop.mp4", demo: "/media/acord-form-filler/demo.mp4", poster: "/media/acord-form-filler/poster.jpg" },
-    note: "Demo shows only the client-management and wizard screens; segments containing client documents were removed.",
+    note: "Recorded on a fresh install with an invented client (Sunrise Bakery) and a blank ACORD 25; no real client data appears. The AI-analysis wait is partly sped up.",
     resumeBullets: [
       "Built an LLM pipeline that fills ACORD 125/126/140 commercial insurance PDFs (1,171 fillable fields) from unstructured client documents.",
       "Extracted text from TXT, DOCX and PDF sources and generated an AI client profile used as the mapping context.",
@@ -519,7 +519,7 @@ strategies.py     role-based permission strategies
 factories.py      ReportFactory`,
     },
     media: { loop: "/media/inventory-management-tool/loop.mp4", demo: "/media/inventory-management-tool/demo.mp4", poster: "/media/inventory-management-tool/poster.jpg" },
-    note: "Recorded locally with Playwright against synthetic demo data; idle moments are sped up.",
+    note: "Recorded locally in 1080p against a separate synthetic demo database; no real orders or accounts are shown.",
     links: [{ label: "Source on GitHub", href: "https://github.com/iPythonezta/InventoryManagementTool" }],
     resumeBullets: [
       "Built a point-of-sale and inventory system with a Django REST Framework backend and a React frontend for small retail stores.",
